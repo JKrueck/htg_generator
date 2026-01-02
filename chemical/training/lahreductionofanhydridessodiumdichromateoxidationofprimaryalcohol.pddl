@@ -1,0 +1,215 @@
+(define (problem lahreductionofanhydridessodiumdichromateoxidationofprimaryalcohol)
+  (:domain chemical)
+  (:objects
+    o1 - hydrogen
+    o2 - oxygen
+    o3 - oxygen
+    o4 - aluminium
+    o5 - oxygen
+    o6 - oxygen
+    o7 - carbon
+    o8 - carbon
+    o9 - lithium
+    o10 - oxygen
+    o11 - hydrogen
+    o12 - hydrogen
+    o13 - hydrogen
+    o14 - hydrogen
+    o15 - hydrogen
+    o16 - hydrogen
+    o17 - hydrogen
+    o18 - carbon
+    o19 - hydrogen
+    o20 - hydrogen
+    o21 - oxygen
+    o22 - hydrogen
+    o23 - hydrogen
+    o24 - hydrogen
+    o25 - sodium
+    o26 - sodium
+    o27 - oxygen
+    o28 - carbon
+    o29 - oxygen
+    o30 - oxygen
+    o31 - hydrogen
+    o32 - chromium
+    o33 - chromium
+    o34 - oxygen
+    o35 - oxygen
+    o36 - oxygen
+    o37 - carbon
+    o38 - carbon
+    o39 - carbon
+  )
+  (:init
+    =(o1 o11)
+    =(o10 o5)
+    =(o10 o6)
+    =(o11 o17)
+    =(o12 o1)
+    =(o12 o11)
+    =(o12 o13)
+    =(o12 o14)
+    =(o12 o15)
+    =(o12 o19)
+    =(o12 o20)
+    =(o12 o22)
+    =(o12 o23)
+    =(o12 o24)
+    =(o12 o31)
+    =(o13 o1)
+    =(o13 o11)
+    =(o13 o12)
+    =(o13 o14)
+    =(o13 o15)
+    =(o13 o19)
+    =(o13 o20)
+    =(o13 o22)
+    =(o13 o23)
+    =(o13 o24)
+    =(o13 o31)
+    =(o14 o1)
+    =(o14 o11)
+    =(o14 o12)
+    =(o14 o13)
+    =(o14 o15)
+    =(o14 o19)
+    =(o14 o20)
+    =(o14 o22)
+    =(o14 o23)
+    =(o14 o24)
+    =(o14 o31)
+    =(o15 o1)
+    =(o15 o11)
+    =(o16 o1)
+    =(o19 o20)
+    =(o19 o22)
+    =(o19 o23)
+    =(o19 o24)
+    =(o19 o31)
+    =(o2 o10)
+    =(o2 o27)
+    =(o2 o29)
+    =(o2 o3)
+    =(o2 o30)
+    =(o2 o36)
+    =(o2 o5)
+    =(o2 o6)
+    =(o20 o23)
+    =(o20 o24)
+    =(o21 o34)
+    =(o21 o35)
+    =(o22 o20)
+    =(o22 o23)
+    =(o22 o24)
+    =(o22 o31)
+    =(o24 o23)
+    =(o25 o26)
+    =(o26 o25)
+    =(o27 o21)
+    =(o27 o29)
+    =(o27 o3)
+    =(o27 o30)
+    =(o27 o34)
+    =(o27 o35)
+    =(o27 o36)
+    =(o27 o5)
+    =(o28 o18)
+    =(o29 o21)
+    =(o29 o27)
+    =(o29 o3)
+    =(o29 o30)
+    =(o29 o34)
+    =(o29 o35)
+    =(o29 o36)
+    =(o29 o5)
+    =(o3 o10)
+    =(o3 o21)
+    =(o3 o30)
+    =(o3 o34)
+    =(o3 o35)
+    =(o3 o36)
+    =(o3 o6)
+    =(o30 o21)
+    =(o30 o34)
+    =(o30 o35)
+    =(o30 o36)
+    =(o31 o19)
+    =(o31 o20)
+    =(o31 o23)
+    =(o31 o24)
+    =(o33 o32)
+    =(o34 o35)
+    =(o5 o10)
+    =(o5 o2)
+    =(o5 o3)
+    =(o5 o30)
+    =(o5 o36)
+    =(o5 o6)
+    =(o6 o10)
+    =(o6 o5)
+    =(o7 o18)
+    =(o7 o28)
+    =(o8 o7)
+    bond(o1 o2)
+    bond(o12 o4)
+    bond(o13 o4)
+    bond(o16 o2)
+    bond(o18 o22)
+    bond(o18 o24)
+    bond(o18 o35)
+    bond(o18 o39)
+    bond(o21 o12)
+    bond(o28 o19)
+    bond(o28 o31)
+    bond(o28 o34)
+    bond(o28 o38)
+    bond(o29 o25)
+    bond(o3 o11)
+    bond(o3 o17)
+    bond(o30 o26)
+    bond(o32 o30)
+    bond(o32 o5)
+    bond(o33 o29)
+    bond(o33 o5)
+    bond(o34 o20)
+    bond(o35 o23)
+    bond(o4 o14)
+    bond(o4 o15)
+    bond(o5 o8)
+    bond(o7 o13)
+    bond(o7 o21)
+    bond(o7 o37)
+    bond(o7 o5)
+    doublebond(o10 o7)
+    doublebond(o32 o3)
+    doublebond(o32 o36)
+    doublebond(o33 o2)
+    doublebond(o33 o27)
+    doublebond(o6 o8)
+  )
+  (:goal (and
+    bond(o7 o27)
+    bond(o27 o7)
+    bond(o13 o27)
+    bond(o27 o13)
+    bond(o12 o3)
+    bond(o3 o12)
+    bond(o3 o14)
+    bond(o14 o3)
+    bond(o30 o28)
+    bond(o28 o30)
+    bond(o30 o19)
+    bond(o19 o30)
+    bond(o29 o18)
+    bond(o18 o29)
+    bond(o29 o22)
+    bond(o22 o29)
+    doublebond(o7 o21)
+    doublebond(o21 o7)
+    doublebond(o28 o34)
+    doublebond(o34 o28)
+    doublebond(o18 o35)
+    doublebond(o35 o18)
+  ))
+)

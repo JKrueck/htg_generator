@@ -1,0 +1,167 @@
+(define (problem sodiumdichromateoxidationofprimaryalcohol)
+  (:domain chemical)
+  (:objects
+    o1 - carbon
+    o2 - hydrogen
+    o3 - hydrogen
+    o4 - oxygen
+    o5 - hydrogen
+    o6 - hydrogen
+    o7 - hydrogen
+    o8 - sodium
+    o9 - sodium
+    o10 - oxygen
+    o11 - oxygen
+    o12 - carbon
+    o13 - oxygen
+    o14 - oxygen
+    o15 - carbon
+    o16 - hydrogen
+    o17 - chromium
+    o18 - chromium
+    o19 - hydrogen
+    o20 - oxygen
+    o21 - hydrogen
+    o22 - hydrogen
+    o23 - oxygen
+    o24 - oxygen
+    o25 - oxygen
+    o26 - oxygen
+    o27 - carbon
+    o28 - carbon
+    o29 - carbon
+  )
+  (:init
+    =(o10 o11)
+    =(o10 o13)
+    =(o10 o14)
+    =(o10 o20)
+    =(o10 o23)
+    =(o10 o25)
+    =(o10 o26)
+    =(o10 o4)
+    =(o11 o14)
+    =(o11 o20)
+    =(o11 o23)
+    =(o11 o25)
+    =(o11 o4)
+    =(o12 o1)
+    =(o13 o10)
+    =(o13 o11)
+    =(o13 o14)
+    =(o13 o20)
+    =(o13 o23)
+    =(o13 o25)
+    =(o13 o26)
+    =(o13 o4)
+    =(o14 o20)
+    =(o14 o23)
+    =(o14 o25)
+    =(o14 o4)
+    =(o15 o1)
+    =(o15 o12)
+    =(o16 o2)
+    =(o16 o3)
+    =(o16 o6)
+    =(o16 o7)
+    =(o18 o17)
+    =(o19 o16)
+    =(o19 o2)
+    =(o19 o21)
+    =(o19 o22)
+    =(o19 o3)
+    =(o19 o5)
+    =(o19 o6)
+    =(o19 o7)
+    =(o2 o16)
+    =(o2 o3)
+    =(o2 o5)
+    =(o2 o6)
+    =(o2 o7)
+    =(o20 o23)
+    =(o21 o16)
+    =(o21 o19)
+    =(o21 o2)
+    =(o21 o3)
+    =(o21 o5)
+    =(o21 o6)
+    =(o21 o7)
+    =(o22 o16)
+    =(o22 o19)
+    =(o22 o2)
+    =(o22 o21)
+    =(o22 o3)
+    =(o22 o5)
+    =(o22 o6)
+    =(o22 o7)
+    =(o24 o10)
+    =(o24 o11)
+    =(o24 o13)
+    =(o24 o14)
+    =(o24 o25)
+    =(o24 o26)
+    =(o26 o11)
+    =(o26 o14)
+    =(o26 o25)
+    =(o3 o6)
+    =(o3 o7)
+    =(o4 o20)
+    =(o4 o23)
+    =(o5 o16)
+    =(o5 o3)
+    =(o5 o6)
+    =(o5 o7)
+    =(o7 o6)
+    =(o8 o9)
+    =(o9 o8)
+    bond(o1 o23)
+    bond(o1 o29)
+    bond(o1 o5)
+    bond(o1 o7)
+    bond(o12 o16)
+    bond(o12 o2)
+    bond(o12 o20)
+    bond(o12 o28)
+    bond(o13 o8)
+    bond(o14 o9)
+    bond(o15 o19)
+    bond(o15 o22)
+    bond(o15 o27)
+    bond(o15 o4)
+    bond(o17 o14)
+    bond(o17 o26)
+    bond(o18 o13)
+    bond(o18 o26)
+    bond(o20 o3)
+    bond(o23 o6)
+    bond(o4 o21)
+    doublebond(o17 o11)
+    doublebond(o17 o25)
+    doublebond(o18 o10)
+    doublebond(o18 o24)
+  )
+  (:goal (and
+    bond(o15 o10)
+    bond(o10 o15)
+    bond(o22 o10)
+    bond(o10 o22)
+    bond(o21 o11)
+    bond(o11 o21)
+    bond(o11 o19)
+    bond(o19 o11)
+    bond(o14 o12)
+    bond(o12 o14)
+    bond(o14 o2)
+    bond(o2 o14)
+    bond(o13 o1)
+    bond(o1 o13)
+    bond(o13 o5)
+    bond(o5 o13)
+    doublebond(o15 o4)
+    doublebond(o4 o15)
+    doublebond(o12 o20)
+    doublebond(o20 o12)
+    doublebond(o1 o23)
+    doublebond(o23 o1)
+  ))
+)
